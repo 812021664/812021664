@@ -7,7 +7,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=812021664&label=Profile%20views&color=0e75b6&style=flat" alt="812021664" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=812021664" alt="812021664" /></a> </p>
   
 - I am presently working on the project  Robotic Prosthetic Hand which include Arduino & Embedded System with Designing 5-finger servo-controlled prosthetic hand using Arduino with tendon-based mechanism. The Projects Aims to reduce cost by 70% vs commercial prosthetics; working on EMG-based control integration.
   
